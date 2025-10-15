@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.python-version
+
+# Environments and caches
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Builds
+build/
+dist/
+
+# Gradio (local runtime artifacts, if created)
+.gradio/

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "2025-ICU-042",
+    "features": { "HR": 118, "SBP": 92, "RR": 28, "SpO2": 90, "Lactate": 3.8, "GCS": 13, "pH_missing": 1, "ABG_missing": 1 }
+  },
+  {
+    "id": "2025-ICU-071",
+    "features": { "HR": 88, "SBP": 120, "RR": 18, "SpO2": 97, "Lactate": 1.6, "GCS": 15, "pH_missing": 0, "ABG_missing": 0 }
+  },
+  {
+    "id": "2025-ICU-095",
+    "features": { "HR": 135, "SBP": 85, "RR": 32, "SpO2": 88, "Lactate": 5.2, "GCS": 11, "pH_missing": 1, "ABG_missing": 0 }
+  }
+]
